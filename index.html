@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+  <meta name="theme-color" content="#141414">
+  <meta name="color-scheme" content="dark">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Кошелёк — IziMarket</title>
+  <link rel="icon" href="assets/logo.svg">
+  <link rel="preload" href="assets/inter-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="app.css">
+  <script defer src="icons.js"></script>
+  <script defer src="pricing.js"></script>
+  <script defer src="vendor/number-flow.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">К содержимому</a>
+  <header id="site"></header>
+  <main id="main" tabindex="-1"></main>
+  <aside class="scenario-tools" aria-label="Настройки"><button type="button" class="scenario-control" data-do="settings" aria-label="Настройки" aria-haspopup="dialog"></button></aside>
+  <dialog id="modal" aria-labelledby="modal-heading"></dialog>
+  <div id="announcement" class="sr" role="status" aria-atomic="true"></div>
+  <div id="toast" role="status"></div>
+</body>
+</html>
